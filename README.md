@@ -19,27 +19,29 @@
 
 ## Структура проекта
 
+```
 Sprint_6/
-├── pages/ # Page Object Model
-│ ├── base_page.py # Базовые методы
-│ ├── main_page.py # Методы для главной страницы
-│ └── order_page.py # Методы для страницы заказа
+├── locators/                   # Локаторы элементов
+│   ├── faq_locators.py         # Локаторы для раздела FAQ
+│   ├── main_page_locators.py   # Локаторы для главной страницы
+│   └── order_page_locators.py  # Локаторы для страницы заказа
 │
-├── locators/ # Локаторы элементов
-│ ├── faq_locators.py # Локаторы для раздела "Вопросы о важном"
-│ ├── main_page_locators.py # Локаторы для главной страницы
-│ └── order_page_locators.py # Локаторы для страницы заказа
+├── pages/                      # Page Object Model
+│   ├── base_page.py            # Базовые методы
+│   ├── main_page.py            # Методы для главной страницы
+│   └── order_page.py           # Методы для страницы заказа
 │
-├── tests/ # Тесты
-│ ├── test_faq.py # Проверка выпадающего списка FAQ
-│ ├── test_header.py # Проверка переходов по логотипам
-│ └── test_order.py # Позитивный сценарий заказа самоката
+├── tests/                      # Тесты
+│   ├── test_faq.py             # Проверка выпадающего списка FAQ
+│   ├── test_header.py          # Проверка переходов по логотипам
+│   └── test_order.py           # Позитивный сценарий заказа самоката
 │
-├── data.py # Тестовые данные (пользователи, вопросы FAQ)
-├── urls.py # URL-адреса для тестирования
-├── conftest.py # Pytest-фикстуры
-├── requirements.txt # Зависимости проекта
-└── README.md # Описание проекта
+├── data.py                     # Тестовые данные
+├── urls.py                     # URL-адреса
+├── conftest.py                 # Pytest-фикстуры
+├── requirements.txt            # Зависимости проекта
+└── README.md                   # Описание проекта
+```
 
 ## Тестовые сценарии
 
